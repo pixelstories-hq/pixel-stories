@@ -4,6 +4,33 @@ description: Find specific releases and changelogs for the game maker.
 tableOfContents: false
 ---
 
+## 1.3.1
+
+**November 20, 2026**
+
+Localization
+
+- Added localized text styles for all text style usage.
+- Improved default localization table sorting.
+- Fixed the localization table map filter skipping text from nested actions.
+
+Controls and game UI
+
+- Added an "Ignored by UI navigation" option for UI buttons, so on-screen buttons intended for mouse usage do not overtake game controls.
+- Renamed the "Set UI Focus" action to "Set Controls Target".
+- Added variables and expressions for event trigger label text.
+- Added delete save, load game, and restart game buttons to the options menu and added more spacing configuration.
+- Changed the language and fullscreen buttons to be below the sound rows.
+- Fixed opposite directional inputs cancelling out player movement.
+- Fixed held movement keys no longer moving the player after a dialogue opens and closes.
+
+Other changes
+
+- Added "ms" and "px" unit options for footstep sound spacing.
+- Changed "Set NPC directions" to use all 8 directions when available.
+- Fixed pressing Exit Game in a playtest closing PS Maker.
+- Fixed scrolling bug in the select action dropdown.
+
 ## 1.3.0
 
 **November 8, 2026**
