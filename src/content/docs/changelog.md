@@ -4,6 +4,17 @@ description: Find specific releases and changelogs for the game maker.
 tableOfContents: false
 ---
 
+## 1.3.2
+
+**November 30, 2026**
+
+- Added mouse binding support for all control bindings and added mouse 4 and 5 buttons.
+- Renamed "key binding" to "Input binding" in the add event trigger action.
+- Handle mouse input by differentiating between mouse cursor position vs player position to trigger the event.
+- Added pause behavior settings for system menu background music.
+- Added vertical text alignment.
+- Fixed an unfinished sound from a previous map playing when opening and closing the options menu.
+
 ## 1.3.1
 
 **November 20, 2026**
