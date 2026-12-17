@@ -4,6 +4,12 @@ description: Find specific releases and changelogs for the game maker.
 tableOfContents: false
 ---
 
+## 1.3.3
+
+**December 16, 2026**
+
+- Add file-based saves for Windows exports with configurable save folder
+
 ## 1.3.2
 
 **November 30, 2026**
