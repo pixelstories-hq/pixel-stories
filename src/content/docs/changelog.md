@@ -4,11 +4,17 @@ description: Find specific releases and changelogs for the game maker.
 tableOfContents: false
 ---
 
+## 1.3.4
+
+**December 25, 2026**
+
+- Fixed corrupted backups not being properly cleaned up.
+
 ## 1.3.3
 
 **December 16, 2026**
 
-- Add file-based saves for Windows exports with configurable save folder
+- Add file-based saves for Windows exports with configurable save folder.
 
 ## 1.3.2
 
